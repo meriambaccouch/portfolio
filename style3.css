@@ -1,0 +1,352 @@
+
+/* Général */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+html{
+    width: 100%;
+    box-sizing: border-box;
+}
+body {
+     margin: 0;
+    width: 100%;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background: #ead9ec;
+    color: #292044;
+    padding: 15px;
+}
+
+.container {
+    max-width: 1100px;
+    min-height: 580px;
+    margin: 0 auto;
+       width: 100%;
+    padding: 20px 40px;
+    background: #fff9fc;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px #cdb8d0;
+}
+
+
+/* Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 55px;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-style: italic;
+    color: #59376d;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #292044;
+    font-size: 15px;
+    padding: 10px 17px;
+    font-weight: bold;
+    transition: 0.4s ;
+}
+
+nav a:hover {
+     transform: translateY(-3px);
+    color: white;
+    background-color: #9a6b9e;
+    border-radius: 25px;
+}
+
+.active {
+    background: #80518e;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 25px;
+}
+
+.contact {
+       font-weight: bold;
+    background: #59376d;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 25px;
+    font-size: 14.5px;
+    transition: 0.4s;
+}
+
+.contact:hover{
+    background-color: #9a6b9e;
+    transform: translateY(-3px);
+}
+
+/* Titre */
+
+.heading p {
+    color: #805b8b;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #a477ae;
+}
+
+
+/* Illustration */
+
+.illustration {
+    position: absolute;
+    top: 105px;
+    right: 14%;
+    font-size: 110px;
+    background: #ead8ee;
+    width: 190px;
+    height: 130px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Cartes */
+
+.card {
+    background: #fffafd;
+    border-radius: 20px;
+    padding: 18px;
+    box-shadow: 0 3px 12px #eee1ef;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+
+/* Première ligne */
+
+.top-cards {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.top-cards .card {
+    width: 50%;
+}
+
+
+/* Compétences techniques */
+
+.skills {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.skill-icon:hover{
+    transform:scale(1.2);
+}
+.skill-icon {
+    width: 42px;
+    height: 42px;
+    margin: auto;
+    margin-bottom: 8px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    font-weight: bold;
+    color: white;
+     transition: 0.4s;
+}
+
+.html {
+    background: #e85d38;
+}
+
+.css {
+    background: #2875c7;
+}
+
+.js {
+    background: #f0c947;
+    color: #292044;
+}
+
+.sql {
+    background: #3989d0;
+}
+
+.skill p {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* Langues */
+
+.languages {
+     display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    text-align: center;
+}
+.language{
+    flex: 1;
+    min-width: 0;
+}
+.language img{
+      width: 55px;
+    height: 40px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 10px;
+    border-radius: 5px;
+    transition: 0.4s;
+}
+.language img:hover{
+    transform:scale(1.2);
+}
+.languages p {
+    font-size: 13px;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+
+/* Deuxième ligne */
+
+.bottom-cards {
+    display: flex;
+    gap: 15px;
+}
+
+.bottom-cards .card {
+    width: 50%;
+}
+
+
+/* Parcours */
+
+.parcours {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.parcours .icon {
+    font-size: 38px;
+}
+
+.parcours h3 {
+    margin-top: 5px;
+}
+
+.parcours p {
+    font-size: 14px;
+    line-height: 25px;
+}
+
+
+/* Centres d'intérêt */
+
+.interests h3 span {
+    color: #a477ae;
+    font-size: 24px;
+    margin-right: 8px;
+}
+
+.interest-list {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.interest-list span {
+    background: #ead8ee;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin: auto;
+    font-size: 22px;
+    transition: 0.4s;
+}
+.interest-list span:hover {
+    transform: scale(1.2);
+}
+
+
+.interest-list p {
+    font-size: 11px;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+
+/* Adaptation téléphone */
+
+@media (max-width: 750px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .illustration {
+        display: none;
+    }
+
+    .top-cards,
+    .bottom-cards {
+        flex-direction: column;
+    }
+
+    .top-cards .card,
+    .bottom-cards .card {
+        width: 100%;
+    }
+
+    .interest-list {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+}

@@ -1,0 +1,297 @@
+/* Général */
+
+* {
+    margin: 0;
+    padding: 0;
+
+}
+html{
+    width: 100%;
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background: #ead9ec;
+    color: #292044;
+    padding: 15px;
+}
+
+.container {
+    max-width: 1100px;
+    min-height: 580px;
+    margin: 0 auto;
+       width: 100%;
+    padding: 20px 40px;
+    background: #fff9fc;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px #cdb8d0;
+}
+
+
+/* Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 55px;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-style: italic;
+    color: #59376d;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+     padding: 10px 17px;
+    color: #292044;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.4s ;
+}
+
+nav a:hover {
+    transform: translateY(-3px);
+    color: white;
+    background-color: #9a6b9e;
+    border-radius: 25px;
+}
+
+.active {
+    background: #59376d;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 20px;
+}
+
+.contact-btn {
+     font-weight: bold;
+    background: #59376d;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 25px;
+  
+    font-size: 14.5px;
+    transition: 0.4s;
+}
+.contact-btn:hover{
+    background-color: #9a6b9e;
+    transform: translateY(-4px);
+}
+
+/* Contenu principal */
+
+main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     flex-direction: row;
+    gap: 35px;
+}
+
+
+/* Partie gauche */
+
+.left {
+    width: 52%;
+}
+
+.subtitle {
+    color: #805b8b;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+h1 span {
+    color: #a477ae;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 22px;
+    margin-bottom: 30px;
+}
+
+
+/* Informations */
+
+.infos p {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.icon {
+    background: #59376d;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+/* Message de fin */
+
+.message {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 27px;
+    margin-top: 40px;
+    margin-left: 15px;
+    transform: rotate(-5deg);
+}
+
+.message span {
+    color: #9c6bb0;
+}
+
+
+/* Formulaire */
+
+.right {
+    width: 48%;
+    background: white;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px #e5d7e7;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+/* Nom et prénom */
+
+.name-fields {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5d9e7;
+    border-radius: 20px;
+    outline: none;
+    font-size: 13px;
+}
+
+.name-fields input {
+    width: 50%;
+}
+
+
+/* Email */
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #9c6bb0;
+}
+
+
+/* Objet */
+
+label {
+    font-size: 13px;
+    margin-bottom: -8px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5d9e7;
+    border-radius: 20px;
+    background: white;
+    outline: none;
+}
+
+
+/* Message */
+
+textarea {
+    width: 100%;
+    height: 100px;
+    padding: 12px;
+    border: 1px solid #e5d9e7;
+    border-radius: 15px;
+    resize: none;
+    outline: none;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Bouton envoyer */
+
+button {
+    background: #59376d;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #805b8b;
+}
+
+
+/* Adaptation téléphone */
+
+@media (max-width: 750px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    main {
+        flex-direction: column;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+}
