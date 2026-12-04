@@ -195,7 +195,10 @@ h1 span {
     background: #f0c947;
     color: #292044;
 }
-
+.python {
+    background: #53aa50;
+    color: #fff;
+}
 .sql {
     background: #3989d0;
 }
