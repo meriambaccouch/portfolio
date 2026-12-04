@@ -155,30 +155,32 @@ h1 span {
 .social-links {
     background-color: #F3EAFA;
     border: 2px solid #59376d;
-    border-radius: 15px;
-    padding: 25px;
-    width: 80%;
-    margin: 30px auto;
+    border-radius: 14px;
+    padding: 12px 18px;
+    width: 60%;
+    margin: 25px auto;
 }
 
 .social-links h3 {
     color: #563477;
-    margin-bottom: 20px;
+    font-size:17px;
+    margin-bottom: 10px;
 }
 
 .social-item {
     display: flex;
     align-items: center;
-    gap: 12px;
-    padding: 12px 0;
+    gap: 10px;
+    padding: 8px 0;
 }
 
 .social-item span {
-    font-size: 22px;
+    font-size: 19px;
 }
 
 .social-item a {
     color: #7950A5;
+    font-size:14px;
     text-decoration: none;
     font-weight: bold;
 }
@@ -192,8 +194,6 @@ h1 span {
     border: none;
     border-top: 1.5px solid #59376d;
 }
-
-
 
 /* Message de fin */
 
