@@ -152,7 +152,46 @@ h1 span {
     justify-content: center;
     align-items: center;
 }
+.social-links {
+    background-color: #F3EAFA;
+    border: 2px solid #59376d;
+    border-radius: 15px;
+    padding: 25px;
+    width: 80%;
+    margin: 30px auto;
+}
 
+.social-links h3 {
+    color: #563477;
+    margin-bottom: 20px;
+}
+
+.social-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+}
+
+.social-item span {
+    font-size: 22px;
+}
+
+.social-item a {
+    color: #7950A5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.social-item a:hover {
+    color: #B36ACB;
+    text-decoration: underline;
+}
+
+.social-links hr {
+    border: none;
+    border-top: 1.5px solid #59376d;
+}
 
 
 
